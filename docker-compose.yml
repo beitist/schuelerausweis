@@ -25,7 +25,7 @@ services:
   # POSTGRESQL DATENBANK
   # ==========================================================================
   db:
-    image: postgres:16-alpine
+    image: postgres:16.16-alpine3.24  # exakt gepinnt; Minor-Updates per Commit
     container_name: hagenid-db
     restart: unless-stopped
 
